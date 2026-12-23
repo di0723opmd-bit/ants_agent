@@ -1,0 +1,5 @@
+ants.db
+STOP
+shots/
+.env
+__pycache__/

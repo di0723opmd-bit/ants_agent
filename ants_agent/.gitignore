@@ -1,0 +1,8 @@
+ants.db
+*.db
+shots/
+STOP
+__pycache__/
+*.pyc
+.env
+*.key
